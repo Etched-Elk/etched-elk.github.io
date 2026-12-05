@@ -14,29 +14,72 @@
       padding: 48px 24px 64px;
       line-height: 1.65;
     }
-    h1 { font-size: 2.1rem; letter-spacing: 0.08em; margin: 0 0 6px; font-weight: 400; }
-    .tagline { color: #6E6153; font-family: system-ui, -apple-system, sans-serif; font-size: 0.98rem; margin-bottom: 36px; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .brand img {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      border: 1px solid #D6CBB5;
+    }
+    h1 { font-size: 1.9rem; letter-spacing: 0.1em; margin: 0 0 2px; font-weight: 400; }
+    .tagline { color: #6E6153; font-family: system-ui, -apple-system, sans-serif; font-size: 0.95rem; margin: 0; }
     .card {
       background: #FBF8F1;
       border: 1px solid #D6CBB5;
       border-radius: 14px;
-      padding: 20px 22px;
+      padding: 22px 24px;
       margin-bottom: 20px;
     }
-    .card h2 { margin: 0 0 6px; font-size: 1.25rem; }
-    .card p { font-family: system-ui, -apple-system, sans-serif; font-size: 0.95rem; color: #5A4E42; margin: 0 0 12px; }
-    a { color: #3D3124; font-family: system-ui, -apple-system, sans-serif; font-size: 0.92rem; font-weight: 600; }
+    .card h2 { margin: 0 0 6px; font-size: 1.3rem; }
+    .card p { font-family: system-ui, -apple-system, sans-serif; font-size: 0.95rem; color: #5A4E42; margin: 0 0 16px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-block;
+      background: #3D3124;
+      color: #FAF6EE;
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .link {
+      color: #3D3124;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
     footer { margin-top: 40px; font-family: system-ui, -apple-system, sans-serif; font-size: 0.85rem; color: #6E6153; }
+    footer a { color: #3D3124; }
   </style>
 </head>
 <body>
-  <h1>ETCHED ELK</h1>
-  <div class="tagline">Minimalist, offline-first puzzle &amp; tabletop games.</div>
+  <div class="brand">
+    <img src="./etched-elk-logo.png" alt="Etched Elk" />
+    <div>
+      <h1>ETCHED ELK</h1>
+      <p class="tagline">Minimalist, offline-first puzzle &amp; tabletop games.</p>
+    </div>
+  </div>
 
   <div class="card">
     <h2>Paper Queens: Star Battle</h2>
-    <p>Daily and endless 1-Queen &amp; 2-Star Battle logic puzzles wrapped in a cozy paper-and-ink stationery aesthetic.</p>
-    <a href="./paper-queens/privacy-policy.html">Privacy Policy</a>
+    <p>Daily and endless 1-Queen &amp; 2-Star Battle logic puzzles wrapped in a calm paper-and-ink stationery notebook.</p>
+    <div class="actions">
+      <a class="btn" href="https://etched-elk.itch.io/paper-queens" rel="noopener">Play in Browser (itch.io)</a>
+      <a class="link" href="./paper-queens/privacy-policy.html">Privacy Policy</a>
+    </div>
   </div>
 
   <footer>
